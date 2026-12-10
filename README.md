@@ -1,5 +1,5 @@
 
- Data & AI Engineer working in insurance claims management. My position blends AI engineering, data engineering and product thinking: LLM agents and their harnesses (tools, context and evaluation), RAG systems and knowledge bases, and data pipelines that make reliable data available to the BI team. Each solution is owned end to end, from understanding the pain point to shipping it and measuring the result. Earlier roles in product management, data analytics and public-sector consulting shape how scope is defined, prioritized and measured.
+ AI Engineer working in insurance claims management. My position blends AI engineering, data engineering and product thinking: LLM agents and their harnesses (tools, context and evaluation), RAG systems and knowledge bases, and data pipelines that make reliable data available to the BI team. Each solution is owned end to end, from understanding the pain point to shipping it and measuring the result. Earlier roles in product management, data analytics and public-sector consulting shape how scope is defined, prioritized and measured.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/estanislao-molinas-4057ba1b8/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:estanislao.molinasir@gmail.com)
@@ -28,13 +28,13 @@ An agent that answers questions about official Argentine time series by querying
 
 ## Experience
 
-- **AI & Data Engineer — Colonia Suiza** (Jul 2026–present). Innovation Team, IT Department. Hybrid role between AI engineering, data engineering and product thinking. AI agents and their harnesses, RAG systems and knowledge bases, and data pipelines for the BI team, across 4 business verticals in claims management. Success metrics (time per task, adoption, repeat use) defined before building and tracked from the first release.
+- **AI Engineer — Colonia Suiza** (Jul 2026–present). Innovation Team, IT Department. Hybrid role between AI engineering, data engineering and product thinking. AI agents and their harnesses, RAG systems and knowledge bases, and data pipelines for the BI team, across 4 business verticals in claims management. Success metrics (time per task, adoption, repeat use) defined before building and tracked from the first release.
 
 **Previous roles**
 
 - **Instructor — Diplomacia Activa** (2026, remote). Workshop "AI Tools for Political Scientists and International Relations Professionals": LLMs (Claude) and NotebookLM applied to Political Science and Social Sciences.
 - **AI Product Manager — Project Copilot LLC** (2026, US, remote). Sprint kickoffs, backlog prioritization, Scrum facilitation. Sprint audits and epic and user story drafting with Claude and the Atlassian MCP (Rovo) against the GitHub repository.
-- **B2G Consultant — ASSAL** (Oct 2025–Jul 2026, Santa Fe Province Ministry of Health). Food Handling Certification course digitalized from scratch (1,000+ users on Moodle) and roadmap for 15 educational videos.
+- **AI Product Management Consultant — ASSAL** (Oct 2025–Jul 2026, Santa Fe Province Ministry of Health). Food Handling Certification course digitalized from scratch (1,000+ users on Moodle) and roadmap for 15 educational videos.
 - **AI-Driven Operations Manager — Zagged** (Mar–May 2026, NYC, remote). 35+ concurrent international campaigns with a 30% reduction in delivery time. Reporting automated with Notion Agents and a Claude Skill.md.
 - **Junior SEO Analyst — Refindable** (Jan–Sep 2025, US, remote). SEO performance and content for clients in the US and Australia. Google Search Console → Looker Studio integration for KPI reporting. QA testing of a pre-trained LLM for article writing.
 - **AI Product Manager Trainee — Project Copilot** (Apr 2024–Jan 2025, Santa Fe, remote). Full product cycle (discovery → delivery) with the CTO and PM, using Scrum and Kanban. SOPs documented to standardize team workflows.
@@ -64,7 +64,7 @@ Registered Product Owner™ (RPO) and Registered Scrum Master™ (RSM) — Scrum
 
 ## Español
 
- Data & AI Engineer en gerencia de siniestros. Mi posición combina ingeniería de IA, ingeniería de datos y mirada de producto: agentes LLM y sus harnesses (herramientas, contexto y evaluación), sistemas RAG y bases de conocimiento, y pipelines de datos que ponen información confiable a disposición del equipo de BI. Cada solución se lleva de punta a punta, desde entender el problema hasta entregarla y medir el resultado. Los roles previos en product management, analítica de datos y consultoría para el sector público dan forma a cómo se define, prioriza y mide el alcance.
+ AI Engineer en gerencia de siniestros. Mi posición combina ingeniería de IA, ingeniería de datos y mirada de producto: agentes LLM y sus harnesses (herramientas, contexto y evaluación), sistemas RAG y bases de conocimiento, y pipelines de datos que ponen información confiable a disposición del equipo de BI. Cada solución se lleva de punta a punta, desde entender el problema hasta entregarla y medir el resultado. Los roles previos en product management, analítica de datos y consultoría para el sector público dan forma a cómo se define, prioriza y mide el alcance.
 
 ## Alcance del trabajo
 
@@ -87,13 +87,13 @@ Agente que responde preguntas sobre series de tiempo oficiales de Argentina cons
 
 ## Experiencia
 
-- **AI & Data Engineer — Colonia Suiza** (jul. 2026–actualidad). Equipo de Innovación, Departamento IT. Rol híbrido entre ingeniería de IA, ingeniería de datos y mirada de producto. Agentes de IA y sus harnesses, sistemas RAG y bases de conocimiento, y pipelines de datos para el equipo de BI, en 4 verticales de negocio de gerencia de siniestros. Métricas de éxito (tiempo por tarea, adopción, uso recurrente) definidas antes de construir y seguidas desde la primera versión.
+- **AI Engineer — Colonia Suiza** (jul. 2026–actualidad). Equipo de Innovación, Departamento IT. Rol híbrido entre ingeniería de IA, ingeniería de datos y mirada de producto. Agentes de IA y sus harnesses, sistemas RAG y bases de conocimiento, y pipelines de datos para el equipo de BI, en 4 verticales de negocio de gerencia de siniestros. Métricas de éxito (tiempo por tarea, adopción, uso recurrente) definidas antes de construir y seguidas desde la primera versión.
 
 **Roles anteriores**
 
 - **Profesor — Diplomacia Activa** (2026, remoto). Taller "Herramientas de IA para politólogos e internacionalistas": LLMs (Claude) y NotebookLM aplicados a Ciencia Política y Ciencias Sociales.
 - **AI Product Manager — Project Copilot LLC** (2026, US, remoto). Sprint kickoffs, priorización de backlog, facilitación Scrum. Auditoría de sprints y redacción de epics e historias de usuario con Claude y el MCP de Atlassian (Rovo) sobre el repositorio de GitHub.
-- **Consultor B2G — ASSAL** (oct. 2025–jul. 2026, Ministerio de Salud de Santa Fe). Digitalización desde cero del curso de Certificación en Manipulación de Alimentos (+1.000 usuarios en Moodle) y roadmap de 15 videos educativos.
+- **Consultor de Producto IA — ASSAL** (oct. 2025–jul. 2026, Ministerio de Salud de Santa Fe). Digitalización desde cero del curso de Certificación en Manipulación de Alimentos (+1.000 usuarios en Moodle) y roadmap de 15 videos educativos.
 - **AI-Driven Operations Manager — Zagged** (mar.–may. 2026, NYC, remoto). 35+ campañas internacionales concurrentes con una reducción del 30 % en el tiempo de entrega. Reporting automatizado con Notion Agents y un Claude Skill.md.
 - **Junior SEO Analyst — Refindable** (ene.–sept. 2025, US, remoto). SEO performance y contenido para clientes de USA y Australia. Integración Google Search Console → Looker Studio para reporting de KPIs. QA de un LLM preentrenado para redacción de artículos.
 - **AI Product Manager Trainee — Project Copilot** (abr. 2024–ene. 2025, Santa Fe, remoto). Ciclo completo de producto (discovery → delivery) junto al CTO y el PM, con Scrum y Kanban. SOPs documentados para estandarizar los workflows del equipo.
